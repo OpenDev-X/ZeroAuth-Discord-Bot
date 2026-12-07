@@ -1,0 +1,6 @@
+{
+  "name": "ZeroAuth Discord Bot",
+  "description": "Protected ZeroAuth Discord.js v14 bot workspace for Roblox script hub license redemption, loadstring delivery, HWID resets, and staff key management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
